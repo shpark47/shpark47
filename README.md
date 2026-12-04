@@ -19,6 +19,13 @@
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=323330)
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
 
+## 외주 가능 업무
+
+- **백엔드 기능 개발:** Java/Spring, Spring Boot 기반 REST API 및 서비스 기능 구현
+- **프런트엔드 기능 개발:** Vue 3 화면과 사용자 기능 구현
+- **API 연동:** 프런트엔드와 백엔드 연결 및 데이터 표시
+- **기존 서비스 개선:** 기능 추가와 버그 수정
+
 ## Featured Projects
 
 ### [제대로 (Jaedaero)](https://github.com/BellongBellong/Jaedaero_backend)
