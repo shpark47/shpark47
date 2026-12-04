@@ -25,7 +25,7 @@
 군 장병을 위한 자산 관리 서비스. 자산 현황, 전역 예상 자산, AI 분석, 챌린지 기능을 제공합니다.
 
 - **기여:** 미션·챌린지 및 랭킹 기능, 뱃지 관련 API 개발
-- **기술:** Java 17, Spring Boot, MyBatis, MySQL, Vue 3
+- **기술:** Java 17, Spring, MyBatis, MySQL, Vue 3
 - **링크:** [백엔드 저장소](https://github.com/BellongBellong/Jaedaero_backend) · [프런트엔드 저장소](https://github.com/BellongBellong/Jaedaero_frontend) · [내 백엔드 PR](https://github.com/BellongBellong/Jaedaero_backend/pulls?q=is%3Apr+author%3Ashpark47)
 
 ## Contact
