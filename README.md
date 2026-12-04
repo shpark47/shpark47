@@ -21,7 +21,7 @@ BellongBellong 팀이 만든 군 장병 대상 자산 관리 서비스입니다.
 ## 기술 스택
 
 - **Frontend:** Vue 3, JavaScript, Vite, Pinia, Vue Router, Tailwind CSS
-- **Backend:** Java 17, Spring MVC, Spring Security, MyBatis
+- **Backend:** Java 17, Spring MVC, Spring Boot, Spring Security, MyBatis
 - **Database & tools:** MySQL, Redis, GitHub Actions
 
 ## 연락처
