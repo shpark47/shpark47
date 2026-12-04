@@ -1,4 +1,4 @@
-# 안녕하세요, 박성훈(shpark47)입니다 👋
+# 안녕하세요, 박성훈입니다 👋
 
 웹 화면과 서버 기능을 연결해 사용자 흐름을 완성하는 개발자입니다.  
 **웹 서비스 개발 외주 및 협업 문의를 환영합니다.**
@@ -11,13 +11,12 @@
 
 ## Tech Stack
 
-![Java](https://img.shields.io/badge/Java-2563EB?style=flat-square&logo=openjdk&logoColor=white)
-![Spring Boot](https://img.shields.io/badge/Spring%20Boot-2563EB?style=flat-square&logo=springboot&logoColor=white)
-![MyBatis](https://img.shields.io/badge/MyBatis-2563EB?style=flat-square)
-![Vue 3](https://img.shields.io/badge/Vue%203-2563EB?style=flat-square&logo=vuedotjs&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-2563EB?style=flat-square&logo=javascript&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-2563EB?style=flat-square&logo=mysql&logoColor=white)
-![Redis](https://img.shields.io/badge/Redis-2563EB?style=flat-square&logo=redis&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
+![Spring Boot](https://img.shields.io/badge/Spring%20Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white)
+![MyBatis](https://img.shields.io/badge/MyBatis-555555?style=flat-square)
+![Vue 3](https://img.shields.io/badge/Vue%203-4FC08D?style=flat-square&logo=vuedotjs&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=323330)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
 
 ## Featured Projects
 
@@ -34,5 +33,5 @@
 외주 및 협업 문의는 이메일로 보내 주세요.  
 프로젝트 내용, 일정, 예상 범위를 함께 알려 주시면 확인 후 답변드리겠습니다.
 
-[![Email](https://img.shields.io/badge/Email-2563EB?style=flat-square&logo=gmail&logoColor=white)](mailto:shp04078@naver.com)
-[![GitHub](https://img.shields.io/badge/GitHub-2563EB?style=flat-square&logo=github&logoColor=white)](https://github.com/shpark47)
+[![Email](https://img.shields.io/badge/Email-0A66C2?style=flat-square&logo=gmail&logoColor=white)](mailto:shp04078@naver.com)
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/shpark47)
