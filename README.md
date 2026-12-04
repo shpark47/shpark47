@@ -1,27 +1,30 @@
-# Hi there! 👋 I'm shpark47
+# 안녕하세요, 개발자 박성훈입니다 👋
 
-**"더 나은 코드로 세상에 가치를 더하는 개발자"**
-백엔드/프론트엔드 역량을 두루 갖춘 풀스택 지향 개발자입니다.
+웹 서비스의 화면과 서버 기능을 함께 다루는 풀스택 지향 개발자입니다. 팀 프로젝트에서는 기능을 작은 단위로 구현하고, 프런트엔드와 백엔드 API를 연결해 사용자 흐름을 완성해 왔습니다.
 
----
+외주 및 협업 문의는 [이메일](mailto:shp04078@naver.com)로 보내 주세요.
 
-## 🛠 Tech Stack
+## 대표 프로젝트: 제대로 (Jaedaero)
 
-### 💻 Web & Frontend (사용자 중심의 경험 설계)
-<img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white"> <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white"> <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black">
-<img src="https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black"> <img src="https://img.shields.io/badge/Vue.js-4FC08D?style=flat-square&logo=vuedotjs&logoColor=white"> <img src="https://img.shields.io/badge/Thymeleaf-005F0F?style=flat-square&logo=thymeleaf&logoColor=white">
+[Jaedaero 프런트엔드](https://github.com/BellongBellong/Jaedaero_frontend) · [Jaedaero 백엔드](https://github.com/BellongBellong/Jaedaero_backend)
 
-### ⚙️ Backend & Logic (안정적인 서비스 기반 구축)
-<img src="https://img.shields.io/badge/Java-007396?style=flat-square&logo=java&logoColor=white"> <img src="https://img.shields.io/badge/Spring-6DB33F?style=flat-square&logo=spring&logoColor=white"> <img src="https://img.shields.io/badge/SpringBoot-6DB33F?style=flat-square&logo=springboot&logoColor=white">
-<img src="https://img.shields.io/badge/Servlet%2FJSP-007396?style=flat-square&logo=java&logoColor=white"> <img src="https://img.shields.io/badge/MyBatis-000000?style=flat-square&logo=mybatis&logoColor=white">
+BellongBellong 팀이 만든 군 장병 대상 자산 관리 서비스입니다. 금융 데이터와 소득 정보를 바탕으로 자산 관리, 전역 예상 자산, AI 분석, 챌린지 기능을 제공합니다. 프런트엔드는 Vue 3, JavaScript로, 백엔드는 Java 17, Spring MVC, MyBatis, MySQL로 구성되어 있습니다.
 
-### 🗄️ Database & Infrastructure (데이터 최적화 및 관리)
-<img src="https://img.shields.io/badge/Oracle-F80000?style=flat-square&logo=oracle&logoColor=white"> <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white"> <img src="https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white">
+### Jaedaero에서 확인되는 개인 기여
 
----
+- 백엔드 미션 및 챌린지 기능과 랭킹 조회·다음 순위 목표 기능
+- 마이페이지의 뱃지 관련 API와 데이터 구조
+- 프런트엔드 챌린지의 다음 순위 목표 표시, 휴가 모드 이벤트 기능, AI 분석 적용 상태 표시
 
-## 📫 Contact
-* **GitHub**: [@shpark47](https://github.com/shpark47)
-* **Email**: shp04078@naver.com
+위 항목은 제 계정으로 등록되어 병합된 [백엔드 PR](https://github.com/BellongBellong/Jaedaero_backend/pulls?q=is%3Apr+author%3Ashpark47)과 [프런트엔드 PR](https://github.com/BellongBellong/Jaedaero_frontend/pulls?q=is%3Apr+author%3Ashpark47)에서 확인할 수 있습니다. 프로젝트 전체 결과는 BellongBellong 팀의 작업입니다.
 
----
+## 기술 스택
+
+- **Frontend:** Vue 3, JavaScript, Vite, Pinia, Vue Router, Tailwind CSS
+- **Backend:** Java 17, Spring MVC, Spring Security, MyBatis
+- **Database & tools:** MySQL, Redis, GitHub Actions
+
+## 연락처
+
+- Email: [shp04078@naver.com](mailto:shp04078@naver.com)
+- GitHub: [@shpark47](https://github.com/shpark47)
