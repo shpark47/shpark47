@@ -28,7 +28,7 @@
 
 ## Featured Projects
 
-### [제대로 (Jaedaero)](https://github.com/BellongBellong/Jaedaero_backend)
+### [제대로 (Jaedaero)](https://github.com/BellongBellong)
 
 군 장병을 위한 자산 관리 서비스. 자산 현황, 전역 예상 자산, AI 분석, 챌린지 기능을 제공합니다.
 
